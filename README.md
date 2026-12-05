@@ -7,6 +7,10 @@ Proyecto final de Algoritmos y Estructuras de Datos.
 uv sync
 uv run main.py                                  # el juego
 uv run python -m unittest discover -s pruebas -t .   # pruebas, sin ventana
+
+si aun no anda podes probar 
+py main.py
+o abriendo el main.py
 ```
 
 ## Como se juega
