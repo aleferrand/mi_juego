@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Entornos virtuales
+.venv
+
+# Credenciales de la base (NUNCA se suben)
+.env
+
+# Base SQLite local (se regenera con datos/cargar_datos.py)
+*.db
