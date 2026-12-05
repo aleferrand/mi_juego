@@ -109,9 +109,3 @@ pruebas/           147 pruebas, sin ventana (incluye un bot que juega por la int
 - Tienda de Artonia (el edificio esta, falta el menu de compra), pantalla para reemplazar a un companero con el
   equipo lleno, editor de formacion (hoy es automatica).
 - Arte y sonido.
-
-## Quien hizo que
-(completar)
-
-## Balance y agregados al Lore
-(completar)
